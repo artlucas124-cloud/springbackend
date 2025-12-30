@@ -25,7 +25,7 @@ import java.time.LocalDate;
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
-@Table(name="Prestation")
+@Table(name="prestation")
 
 public class Prestation {
 
@@ -49,8 +49,8 @@ public class Prestation {
 
     private String imageUrl;
 
-    @PrePersist
-    public void oncreate(){
-        this.datecreation=LocalDate.now();
-    }
+//    @PrePersist
+//    public void oncreate(){
+//        this.datecreation=LocalDate.now();
+//    }
 }
